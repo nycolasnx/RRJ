@@ -39,10 +39,10 @@ const Header = () => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
-          ? "bg-background/95 backdrop-blur-md shadow-lg border-b border-border"
-          : "bg-transparent"
+          ? "bg-background/98 backdrop-blur-lg shadow-xl border-b border-border/50"
+          : "bg-background/80 backdrop-blur-md"
       }`}
     >
       <div className="container mx-auto px-4">
@@ -52,7 +52,7 @@ const Header = () => {
             onClick={() => scrollToSection("hero")}
             className="flex items-center gap-2 group"
           >
-            <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center group-hover:scale-110 transition-transform">
+            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-primary-glow flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg">
               <Shield className="w-6 h-6 text-white" />
             </div>
             <div className="flex flex-col">
@@ -76,7 +76,7 @@ const Header = () => {
 
           {/* Desktop WhatsApp Button */}
           <Button
-            className="hidden lg:flex bg-primary hover:bg-primary/90 text-white"
+            className="hidden lg:flex bg-gradient-to-r from-primary to-primary-glow hover:shadow-lg hover:scale-105 transition-all text-white font-semibold shadow-md"
             onClick={() => window.open(whatsappLink, "_blank")}
           >
             <MessageCircle className="w-4 h-4 mr-2" />
@@ -110,7 +110,7 @@ const Header = () => {
                 </button>
               ))}
               <Button
-                className="mt-2 mx-4 bg-primary hover:bg-primary/90 text-white"
+                className="mt-2 mx-4 bg-gradient-to-r from-primary to-primary-glow hover:shadow-lg transition-all text-white font-semibold"
                 onClick={() => window.open(whatsappLink, "_blank")}
               >
                 <MessageCircle className="w-4 h-4 mr-2" />
