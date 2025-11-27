@@ -1,5 +1,6 @@
-import { MessageCircle, Mail, Phone, MapPin, Shield } from "lucide-react";
+import { MessageCircle, Mail, Phone, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoRrj from "@/assets/logo-rrj.png";
 
 const Footer = () => {
   const whatsappMessage = "Olá! Tenho interesse no rastreador RRJ.";
@@ -17,15 +18,11 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-primary flex items-center justify-center">
-                <Shield className="w-6 h-6" />
-              </div>
-              <div>
-                <div className="text-2xl font-bold">RRJ</div>
-                <div className="text-sm text-slate-400">Rastreamento</div>
-              </div>
-            </div>
+            <img 
+              src={logoRrj} 
+              alt="RRJ Rastreadores" 
+              className="h-16 w-auto"
+            />
             <p className="text-slate-400 leading-relaxed">
               Tecnologia de ponta em segurança automotiva. 
               Protegendo seu patrimônio com inteligência e eficiência.
