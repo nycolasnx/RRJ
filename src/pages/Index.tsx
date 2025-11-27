@@ -7,6 +7,7 @@ import AppShowcase from "@/components/AppShowcase";
 import DeviceShowcase from "@/components/DeviceShowcase";
 import PredictiveAI from "@/components/PredictiveAI";
 import Benefits from "@/components/Benefits";
+import Testimonials from "@/components/Testimonials";
 import Contact from "@/components/Contact";
 import FAQ from "@/components/FAQ";
 import Footer from "@/components/Footer";
@@ -36,6 +37,9 @@ const Index = () => {
       </div>
       <div id="benefits">
         <Benefits />
+      </div>
+      <div id="testimonials">
+        <Testimonials />
       </div>
       <div id="contact">
         <Contact />
