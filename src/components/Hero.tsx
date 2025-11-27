@@ -29,7 +29,7 @@ const Hero = () => {
             
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
               Proteja seu Veículo com
-              <span className="block mt-2 text-primary-glow">Tecnologia Inteligente</span>
+              <span className="block mt-2 text-white drop-shadow-[0_0_30px_rgba(255,255,255,0.5)] font-extrabold">Tecnologia Inteligente</span>
             </h1>
             
             <p className="text-xl text-white/90 leading-relaxed max-w-xl">
@@ -50,7 +50,7 @@ const Hero = () => {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="border-2 border-white text-white hover:bg-white hover:text-primary font-semibold text-lg px-8 py-6 rounded-xl backdrop-blur-sm"
+                className="border-2 border-white bg-white/20 text-white hover:bg-white hover:text-primary font-semibold text-lg px-8 py-6 rounded-xl backdrop-blur-sm"
               >
                 <Shield className="w-5 h-5 mr-2" />
                 Conhecer Recursos
