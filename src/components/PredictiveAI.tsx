@@ -93,26 +93,34 @@ const PredictiveAI = () => {
 
         {/* Features Grid */}
         <div className="grid md:grid-cols-4 gap-6 mb-12 animate-fade-in" style={{ animationDelay: "0.3s" }}>
-          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center">
-            <MapPin className="w-8 h-8 text-primary mx-auto mb-3" />
+          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center hover:bg-white/10 transition-all group">
+            <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <MapPin className="w-10 h-10 text-white" strokeWidth={2.5} />
+            </div>
             <h4 className="text-white font-semibold mb-2">Localização</h4>
             <p className="text-white/70 text-sm">Endereço completo em cada notificação</p>
           </div>
           
-          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center">
-            <Clock className="w-8 h-8 text-primary mx-auto mb-3" />
+          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center hover:bg-white/10 transition-all group">
+            <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <Clock className="w-10 h-10 text-white" strokeWidth={2.5} />
+            </div>
             <h4 className="text-white font-semibold mb-2">Horário Exato</h4>
             <p className="text-white/70 text-sm">Data e hora de cada evento</p>
           </div>
           
-          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center">
-            <MessageSquare className="w-8 h-8 text-primary mx-auto mb-3" />
+          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center hover:bg-white/10 transition-all group">
+            <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <MessageSquare className="w-10 h-10 text-white" strokeWidth={2.5} />
+            </div>
             <h4 className="text-white font-semibold mb-2">WhatsApp Direto</h4>
             <p className="text-white/70 text-sm">Mensagens instantâneas no seu celular</p>
           </div>
           
-          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center">
-            <Bell className="w-8 h-8 text-primary mx-auto mb-3" />
+          <div className="bg-white/5 backdrop-blur-sm rounded-xl p-6 border border-white/10 text-center hover:bg-white/10 transition-all group">
+            <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
+              <Bell className="w-10 h-10 text-white" strokeWidth={2.5} />
+            </div>
             <h4 className="text-white font-semibold mb-2">Alertas 24/7</h4>
             <p className="text-white/70 text-sm">Monitoramento contínuo sem interrupção</p>
           </div>
