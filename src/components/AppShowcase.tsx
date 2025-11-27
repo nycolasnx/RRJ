@@ -1,11 +1,35 @@
 import { Smartphone, Bell, Lock, Route, Activity } from "lucide-react";
+import locaRrj from "@/assets/loca_rrj.jpg";
+import demosParado from "@/assets/demos_parado.jpg";
+import motoLiga from "@/assets/moto_liga_rrj.jpg";
+import { useState } from "react";
 
 const AppShowcase = () => {
+  const [currentImage, setCurrentImage] = useState(0);
+  
   const features = [
     { icon: Activity, title: "Monitoramento ao Vivo", description: "Acompanhe seu veículo em tempo real no mapa" },
     { icon: Bell, title: "Alertas Inteligentes", description: "Notificações instantâneas de movimentações suspeitas" },
     { icon: Lock, title: "Bloqueio Remoto", description: "Desative o veículo remotamente em caso de emergência" },
     { icon: Route, title: "Histórico de Rotas", description: "Visualize todo o trajeto percorrido pelo veículo" }
+  ];
+
+  const appImages = [
+    { 
+      src: locaRrj, 
+      title: "Interface do Aplicativo", 
+      description: "Rastreamento em tempo real com mapa e dados completos"
+    },
+    { 
+      src: demosParado, 
+      title: "Alerta de Veículo Parado", 
+      description: "Notificação automática via WhatsApp quando o veículo fica parado por 48h"
+    },
+    { 
+      src: motoLiga, 
+      title: "Alerta de Ignição", 
+      description: "Mensagem instantânea no WhatsApp toda vez que a ignição é ligada"
+    }
   ];
 
   return (
@@ -50,80 +74,62 @@ const AppShowcase = () => {
             </div>
           </div>
 
-          {/* 3D Phone Mockup */}
-          <div className="relative animate-scale-in" style={{ animationDelay: "0.3s" }}>
-            <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
-              <div className="absolute inset-0 bg-primary/30 rounded-[3rem] blur-3xl animate-glow-pulse" />
-              <div className="relative perspective-1000">
-                <div className="relative bg-gradient-to-br from-slate-900 to-slate-800 rounded-[3rem] p-3 shadow-2xl border border-white/10 transform rotate-y-12 hover:rotate-y-0 transition-transform duration-700">
-                  <div className="bg-slate-950 rounded-[2.5rem] overflow-hidden">
-                    {/* App Interface */}
-                    <div className="relative h-[600px] bg-gradient-to-br from-slate-900 via-slate-900 to-primary/10">
-                      {/* Status Bar */}
-                      <div className="px-6 py-4 flex items-center justify-between text-white text-xs">
-                        <span>9:41</span>
-                        <div className="flex items-center gap-1">
-                          <div className="w-4 h-3 border border-white rounded-sm" />
-                          <div className="w-1 h-3 bg-white rounded-sm" />
-                        </div>
-                      </div>
-
-                      {/* Map View */}
-                      <div className="relative h-80 bg-gradient-to-br from-primary/30 to-slate-900 m-4 rounded-2xl overflow-hidden">
-                        <div className="absolute inset-0">
-                          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-                            <div className="relative">
-                              <div className="w-16 h-16 bg-primary rounded-full animate-ping opacity-20" />
-                              <div className="absolute inset-0 w-16 h-16 bg-primary rounded-full flex items-center justify-center">
-                                <Activity className="w-8 h-8 text-white" />
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div className="absolute top-4 left-4 right-4 bg-slate-900/80 backdrop-blur-sm rounded-xl p-3 text-white text-sm">
-                          <div className="font-semibold">Monitorando agora</div>
-                          <div className="text-xs text-slate-300">Av. Paulista, 1000 - São Paulo</div>
-                        </div>
-                      </div>
-
-                      {/* Quick Stats */}
-                      <div className="px-4 pb-4 space-y-3">
-                        <div className="bg-slate-800/50 backdrop-blur-sm rounded-xl p-4 text-white">
-                          <div className="flex items-center justify-between mb-2">
-                            <span className="text-sm text-slate-400">Status do Veículo</span>
-                            <span className="text-xs bg-green-500/20 text-green-400 px-2 py-1 rounded-full">Seguro</span>
-                          </div>
-                          <div className="grid grid-cols-3 gap-3 text-center">
-                            <div>
-                              <div className="text-xs text-slate-400">Velocidade</div>
-                              <div className="text-lg font-bold">0 km/h</div>
-                            </div>
-                            <div>
-                              <div className="text-xs text-slate-400">Bateria</div>
-                              <div className="text-lg font-bold text-green-400">100%</div>
-                            </div>
-                            <div>
-                              <div className="text-xs text-slate-400">Sinal</div>
-                              <div className="text-lg font-bold text-primary">Forte</div>
-                            </div>
-                          </div>
-                        </div>
-
-                        <div className="grid grid-cols-2 gap-3">
-                          <button className="bg-primary hover:bg-primary/90 text-white rounded-xl p-3 text-sm font-semibold transition-colors">
-                            <Lock className="w-4 h-4 mx-auto mb-1" />
-                            Bloquear
-                          </button>
-                          <button className="bg-slate-800 hover:bg-slate-700 text-white rounded-xl p-3 text-sm font-semibold transition-colors">
-                            <Route className="w-4 h-4 mx-auto mb-1" />
-                            Histórico
-                          </button>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+          {/* Real App Screenshots */}
+          <div className="relative animate-scale-in space-y-6" style={{ animationDelay: "0.3s" }}>
+            {/* Main Image Display */}
+            <div className="relative mx-auto w-full max-w-sm">
+              <div className="absolute inset-0 bg-primary/30 rounded-3xl blur-3xl animate-glow-pulse" />
+              <div className="relative bg-gradient-to-br from-primary/10 to-background rounded-3xl p-6 border border-primary/20 shadow-2xl">
+                <div className="relative overflow-hidden rounded-2xl bg-slate-900">
+                  <img 
+                    src={appImages[currentImage].src} 
+                    alt={appImages[currentImage].title}
+                    className="w-full h-auto transition-all duration-500"
+                  />
+                </div>
+                
+                {/* Image Info */}
+                <div className="mt-4 text-center space-y-2">
+                  <h3 className="font-bold text-lg text-foreground">{appImages[currentImage].title}</h3>
+                  <p className="text-sm text-muted-foreground">{appImages[currentImage].description}</p>
                 </div>
               </div>
+            </div>
+
+            {/* Image Navigation */}
+            <div className="flex justify-center gap-3">
+              {appImages.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => setCurrentImage(index)}
+                  className={`group relative w-20 h-20 rounded-xl overflow-hidden border-2 transition-all duration-300 ${
+                    currentImage === index 
+                      ? 'border-primary shadow-lg shadow-primary/50 scale-110' 
+                      : 'border-border hover:border-primary/50 opacity-60 hover:opacity-100'
+                  }`}
+                >
+                  <img 
+                    src={appImages[index].src} 
+                    alt={`Preview ${index + 1}`}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+                </button>
+              ))}
+            </div>
+
+            {/* Navigation Dots */}
+            <div className="flex justify-center gap-2">
+              {appImages.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => setCurrentImage(index)}
+                  className={`h-2 rounded-full transition-all duration-300 ${
+                    currentImage === index ? 'w-8 bg-primary' : 'w-2 bg-muted-foreground/30 hover:bg-primary/50'
+                  }`}
+                  aria-label={`Ver imagem ${index + 1}`}
+                />
+              ))}
             </div>
           </div>
         </div>
