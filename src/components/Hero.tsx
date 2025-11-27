@@ -1,5 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Shield, MapPin, Smartphone } from "lucide-react";
+import { MessageCircle, MapPin, Smartphone, Shield } from "lucide-react";
+import logoRrj from "@/assets/logo-rrj.png";
+import trackingIllustration from "@/assets/tracking-illustration.png";
 
 const Hero = () => {
   const whatsappMessage = "Olá! Tenho interesse no rastreador RRJ.";
@@ -29,7 +31,7 @@ const Hero = () => {
             
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
               Proteja seu Veículo com
-              <span className="block mt-2 bg-gradient-to-r from-blue-400 via-blue-300 to-blue-400 bg-clip-text text-transparent drop-shadow-[0_0_40px_rgba(59,130,246,0.8)] font-extrabold animate-pulse">Tecnologia Inteligente</span>
+              <span className="block mt-2 bg-gradient-to-r from-blue-400 via-blue-300 to-blue-400 bg-clip-text text-transparent drop-shadow-[0_0_40px_rgba(59,130,246,0.8)] font-extrabold animate-pulse leading-normal pb-2">Tecnologia Inteligente</span>
             </h1>
             
             <p className="text-xl text-white/90 leading-relaxed max-w-xl">
@@ -83,8 +85,8 @@ const Hero = () => {
                   {/* Phone Header */}
                   <div className="bg-slate-900 px-6 py-4 flex items-center justify-between border-b border-slate-800">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
-                        <Shield className="w-5 h-5 text-white" />
+                      <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center p-1">
+                        <img src={logoRrj} alt="RRJ" className="w-full h-full object-contain" />
                       </div>
                       <div>
                         <div className="font-semibold text-white text-sm">RRJ Tracking</div>
@@ -95,10 +97,12 @@ const Hero = () => {
                   </div>
 
                   {/* Map Display */}
-                  <div className="relative h-80 bg-gradient-to-br from-primary/20 to-slate-900">
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <MapPin className="w-16 h-16 text-primary animate-bounce" />
-                    </div>
+                  <div className="relative h-80 bg-gradient-to-br from-primary/20 to-slate-900 overflow-hidden">
+                    <img 
+                      src={trackingIllustration} 
+                      alt="Tracking Map" 
+                      className="w-full h-full object-cover opacity-80"
+                    />
                     <div className="absolute bottom-4 left-4 right-4 bg-slate-900/90 backdrop-blur-sm rounded-xl p-4 border border-slate-700">
                       <div className="flex items-center justify-between">
                         <div>
