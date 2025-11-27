@@ -53,6 +53,10 @@ const Hero = () => {
                 size="lg" 
                 variant="outline" 
                 className="border-2 border-white bg-white/20 text-white hover:bg-white hover:text-primary font-semibold text-lg px-8 py-6 rounded-xl backdrop-blur-sm"
+                onClick={() => {
+                  const section = document.getElementById('benefits');
+                  section?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }}
               >
                 <Shield className="w-5 h-5 mr-2" />
                 Conhecer Recursos
