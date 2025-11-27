@@ -29,7 +29,7 @@ const Hero = () => {
             
             <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
               Proteja seu Veículo com
-              <span className="block mt-2 text-white drop-shadow-[0_0_30px_rgba(255,255,255,0.5)] font-extrabold">Tecnologia Inteligente</span>
+              <span className="block mt-2 bg-gradient-to-r from-blue-400 via-blue-300 to-blue-400 bg-clip-text text-transparent drop-shadow-[0_0_40px_rgba(59,130,246,0.8)] font-extrabold animate-pulse">Tecnologia Inteligente</span>
             </h1>
             
             <p className="text-xl text-white/90 leading-relaxed max-w-xl">
