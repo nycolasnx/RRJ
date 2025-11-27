@@ -29,9 +29,9 @@ const Hero = () => {
               <span className="text-sm font-medium">Tecnologia de Ponta em Segurança Automotiva</span>
             </div>
             
-            <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
+            <h1 className="text-5xl lg:text-7xl font-bold leading-[1.2]">
               Proteja seu Veículo com
-              <span className="block mt-2 bg-gradient-to-r from-blue-400 via-blue-300 to-blue-400 bg-clip-text text-transparent drop-shadow-[0_0_40px_rgba(59,130,246,0.8)] font-extrabold animate-pulse leading-normal pb-2">Tecnologia Inteligente</span>
+              <span className="block mt-2 text-primary-glow leading-[1.3] pb-1">Tecnologia Inteligente</span>
             </h1>
             
             <p className="text-xl text-white/90 leading-relaxed max-w-xl">
@@ -76,60 +76,106 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Phone Mockup */}
+          {/* Laptop Mockup */}
           <div className="relative animate-scale-in" style={{ animationDelay: "0.3s" }}>
-            <div className="relative mx-auto w-full max-w-md">
-              <div className="absolute inset-0 bg-primary-glow rounded-3xl blur-3xl opacity-50 animate-glow-pulse" />
-              <div className="relative bg-gradient-to-br from-slate-900 to-slate-800 rounded-[3rem] p-3 shadow-2xl border border-white/10">
-                <div className="bg-slate-950 rounded-[2.5rem] overflow-hidden">
-                  {/* Phone Header */}
-                  <div className="bg-slate-900 px-6 py-4 flex items-center justify-between border-b border-slate-800">
+            <div className="relative mx-auto w-full max-w-4xl">
+              <div className="absolute inset-0 bg-primary-glow rounded-2xl blur-3xl opacity-50 animate-glow-pulse" />
+              
+              {/* Laptop Screen */}
+              <div className="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-t-2xl p-3 shadow-2xl border border-white/10">
+                {/* Camera notch */}
+                <div className="absolute top-6 left-1/2 transform -translate-x-1/2 w-2 h-2 rounded-full bg-slate-700 z-10" />
+                
+                {/* Screen content */}
+                <div className="bg-slate-950 rounded-lg overflow-hidden aspect-[16/10]">
+                  {/* Browser Header */}
+                  <div className="bg-slate-900 px-4 py-2 flex items-center gap-2 border-b border-slate-800">
+                    <div className="flex gap-1.5">
+                      <div className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
+                      <div className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
+                      <div className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
+                    </div>
+                    <div className="flex-1 mx-4 bg-slate-800 rounded px-3 py-1 flex items-center gap-2">
+                      <div className="text-xs text-slate-500">tracking.rrj.com.br</div>
+                    </div>
+                  </div>
+
+                  {/* App Header */}
+                  <div className="bg-slate-900 px-6 py-3 flex items-center justify-between border-b border-slate-800">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center p-1">
+                      <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center p-1">
                         <img src={logoRrj} alt="RRJ" className="w-full h-full object-contain" />
                       </div>
                       <div>
-                        <div className="font-semibold text-white text-sm">RRJ Tracking</div>
-                        <div className="text-xs text-slate-400">Monitorando agora</div>
+                        <div className="font-semibold text-white text-sm">RRJ Tracking System</div>
+                        <div className="text-xs text-slate-400">Monitoramento em Tempo Real</div>
                       </div>
                     </div>
-                    <div className="w-3 h-3 rounded-full bg-green-500 animate-pulse" />
+                    <div className="flex items-center gap-2">
+                      <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+                      <span className="text-xs text-slate-400">Online</span>
+                    </div>
                   </div>
 
-                  {/* Map Display */}
-                  <div className="relative h-80 bg-gradient-to-br from-primary/20 to-slate-900 overflow-hidden">
-                    <img 
-                      src={trackingIllustration} 
-                      alt="Tracking Map" 
-                      className="w-full h-full object-cover opacity-80"
+                  {/* Map Display - More realistic */}
+                  <div className="relative h-full bg-slate-900">
+                    <iframe
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1976415381456!2d-46.656564!3d-23.561414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                      className="w-full h-full"
+                      style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) brightness(0.9) contrast(1.1)' }}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
                     />
-                    <div className="absolute bottom-4 left-4 right-4 bg-slate-900/90 backdrop-blur-sm rounded-xl p-4 border border-slate-700">
-                      <div className="flex items-center justify-between">
-                        <div>
-                          <div className="text-xs text-slate-400">Localização Atual</div>
-                          <div className="text-sm font-semibold text-white">Av. Paulista, 1000</div>
+                    
+                    {/* Tracking overlay */}
+                    <div className="absolute top-4 left-4 right-4 bg-slate-900/95 backdrop-blur-md rounded-xl p-4 border border-slate-700/50 shadow-xl">
+                      <div className="grid grid-cols-4 gap-4">
+                        <div className="flex items-center gap-2">
+                          <div className="w-8 h-8 rounded-lg bg-primary/20 flex items-center justify-center">
+                            <MapPin className="w-4 h-4 text-primary" />
+                          </div>
+                          <div>
+                            <div className="text-xs text-slate-400">Localização</div>
+                            <div className="text-sm font-semibold text-white">Av. Paulista</div>
+                          </div>
                         </div>
-                        <Smartphone className="w-5 h-5 text-primary" />
+                        <div className="flex items-center gap-2">
+                          <div className="w-8 h-8 rounded-lg bg-green-500/20 flex items-center justify-center">
+                            <div className="text-xs font-bold text-green-400">42</div>
+                          </div>
+                          <div>
+                            <div className="text-xs text-slate-400">Velocidade</div>
+                            <div className="text-sm font-semibold text-white">km/h</div>
+                          </div>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <div className="w-8 h-8 rounded-lg bg-blue-500/20 flex items-center justify-center">
+                            <Smartphone className="w-4 h-4 text-blue-400" />
+                          </div>
+                          <div>
+                            <div className="text-xs text-slate-400">Status</div>
+                            <div className="text-sm font-semibold text-white">Ativo</div>
+                          </div>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <div className="w-8 h-8 rounded-lg bg-yellow-500/20 flex items-center justify-center">
+                            <Shield className="w-4 h-4 text-yellow-400" />
+                          </div>
+                          <div>
+                            <div className="text-xs text-slate-400">Segurança</div>
+                            <div className="text-sm font-semibold text-white">100%</div>
+                          </div>
+                        </div>
                       </div>
-                    </div>
-                  </div>
-
-                  {/* Quick Actions */}
-                  <div className="bg-slate-900 p-4 grid grid-cols-3 gap-3">
-                    <div className="bg-slate-800 rounded-xl p-3 text-center">
-                      <div className="text-xs text-slate-400">Velocidade</div>
-                      <div className="text-sm font-bold text-white">42 km/h</div>
-                    </div>
-                    <div className="bg-slate-800 rounded-xl p-3 text-center">
-                      <div className="text-xs text-slate-400">Bateria</div>
-                      <div className="text-sm font-bold text-green-400">98%</div>
-                    </div>
-                    <div className="bg-slate-800 rounded-xl p-3 text-center">
-                      <div className="text-xs text-slate-400">Status</div>
-                      <div className="text-sm font-bold text-primary">Ativo</div>
                     </div>
                   </div>
                 </div>
+              </div>
+              
+              {/* Laptop Base */}
+              <div className="relative h-3 bg-gradient-to-b from-slate-800 to-slate-900 rounded-b-xl" />
+              <div className="relative h-6 bg-gradient-to-b from-slate-900 to-slate-950 mx-auto" style={{ width: "120%" }}>
+                <div className="absolute inset-x-0 bottom-0 h-1 bg-slate-950 rounded-b-2xl shadow-2xl" />
               </div>
             </div>
           </div>
