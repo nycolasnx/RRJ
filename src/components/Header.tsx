@@ -67,7 +67,7 @@ const Header = () => {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors rounded-lg hover:bg-accent"
+                className="px-4 py-2 text-sm font-medium text-foreground hover:text-primary transition-colors rounded-lg hover:bg-accent/50"
               >
                 {item.label}
               </button>
@@ -104,7 +104,7 @@ const Header = () => {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className="px-4 py-3 text-left text-sm font-medium text-foreground hover:text-primary hover:bg-accent rounded-lg transition-colors"
+                  className="px-4 py-3 text-left text-sm font-medium text-foreground hover:text-primary hover:bg-accent/50 rounded-lg transition-colors"
                 >
                   {item.label}
                 </button>
