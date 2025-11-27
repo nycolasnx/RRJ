@@ -1,11 +1,7 @@
 import { Smartphone, Bell, Lock, Route, Activity } from "lucide-react";
 import locaRrj from "@/assets/loca_rrj.jpg";
-import demosParado from "@/assets/demos_parado.jpg";
-import motoLiga from "@/assets/moto_liga_rrj.jpg";
-import { useState } from "react";
 
 const AppShowcase = () => {
-  const [currentImage, setCurrentImage] = useState(0);
   
   const features = [
     { icon: Activity, title: "Monitoramento ao Vivo", description: "Acompanhe seu veículo em tempo real no mapa" },
@@ -19,16 +15,6 @@ const AppShowcase = () => {
       src: locaRrj, 
       title: "Interface do Aplicativo", 
       description: "Rastreamento em tempo real com mapa e dados completos"
-    },
-    { 
-      src: demosParado, 
-      title: "Alerta de Veículo Parado", 
-      description: "Notificação automática via WhatsApp quando o veículo fica parado por 48h"
-    },
-    { 
-      src: motoLiga, 
-      title: "Alerta de Ignição", 
-      description: "Mensagem instantânea no WhatsApp toda vez que a ignição é ligada"
     }
   ];
 
@@ -75,61 +61,25 @@ const AppShowcase = () => {
           </div>
 
           {/* Real App Screenshots */}
-          <div className="relative animate-scale-in space-y-6" style={{ animationDelay: "0.3s" }}>
+          <div className="relative animate-scale-in" style={{ animationDelay: "0.3s" }}>
             {/* Main Image Display */}
             <div className="relative mx-auto w-full max-w-sm">
               <div className="absolute inset-0 bg-primary/30 rounded-3xl blur-3xl animate-glow-pulse" />
               <div className="relative bg-gradient-to-br from-primary/10 to-background rounded-3xl p-6 border border-primary/20 shadow-2xl">
                 <div className="relative overflow-hidden rounded-2xl bg-slate-900">
                   <img 
-                    src={appImages[currentImage].src} 
-                    alt={appImages[currentImage].title}
-                    className="w-full h-auto transition-all duration-500"
+                    src={appImages[0].src} 
+                    alt={appImages[0].title}
+                    className="w-full h-auto"
                   />
                 </div>
                 
                 {/* Image Info */}
                 <div className="mt-4 text-center space-y-2">
-                  <h3 className="font-bold text-lg text-foreground">{appImages[currentImage].title}</h3>
-                  <p className="text-sm text-muted-foreground">{appImages[currentImage].description}</p>
+                  <h3 className="font-bold text-lg text-foreground">{appImages[0].title}</h3>
+                  <p className="text-sm text-muted-foreground">{appImages[0].description}</p>
                 </div>
               </div>
-            </div>
-
-            {/* Image Navigation */}
-            <div className="flex justify-center gap-3">
-              {appImages.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => setCurrentImage(index)}
-                  className={`group relative w-20 h-20 rounded-xl overflow-hidden border-2 transition-all duration-300 ${
-                    currentImage === index 
-                      ? 'border-primary shadow-lg shadow-primary/50 scale-110' 
-                      : 'border-border hover:border-primary/50 opacity-60 hover:opacity-100'
-                  }`}
-                >
-                  <img 
-                    src={appImages[index].src} 
-                    alt={`Preview ${index + 1}`}
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
-                </button>
-              ))}
-            </div>
-
-            {/* Navigation Dots */}
-            <div className="flex justify-center gap-2">
-              {appImages.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => setCurrentImage(index)}
-                  className={`h-2 rounded-full transition-all duration-300 ${
-                    currentImage === index ? 'w-8 bg-primary' : 'w-2 bg-muted-foreground/30 hover:bg-primary/50'
-                  }`}
-                  aria-label={`Ver imagem ${index + 1}`}
-                />
-              ))}
             </div>
           </div>
         </div>
