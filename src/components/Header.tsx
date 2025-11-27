@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Shield, Menu, X } from "lucide-react";
+import { MessageCircle, Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
+import logoRrj from "@/assets/logo-rrj.png";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -50,15 +51,13 @@ const Header = () => {
           {/* Logo */}
           <button
             onClick={() => scrollToSection("hero")}
-            className="flex items-center gap-2 group"
+            className="flex items-center group"
           >
-            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-primary to-primary-glow flex items-center justify-center group-hover:scale-110 transition-transform shadow-lg">
-              <Shield className="w-6 h-6 text-white" />
-            </div>
-            <div className="flex flex-col">
-              <span className="text-xl font-bold text-foreground">RRJ</span>
-              <span className="text-xs text-muted-foreground -mt-1">rastreadores</span>
-            </div>
+            <img 
+              src={logoRrj} 
+              alt="RRJ Rastreadores" 
+              className="h-12 w-auto group-hover:scale-105 transition-transform"
+            />
           </button>
 
           {/* Desktop Navigation */}
