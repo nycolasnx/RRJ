@@ -29,9 +29,9 @@ const Hero = () => {
               <span className="text-sm font-medium">Tecnologia de Ponta em Segurança Automotiva</span>
             </div>
             
-            <h1 className="text-5xl lg:text-7xl font-bold leading-[1.2]">
+            <h1 className="text-5xl lg:text-7xl font-bold leading-tight tracking-tight">
               Proteja seu Veículo com
-              <span className="block mt-2 text-primary-glow leading-[1.3] pb-1">Tecnologia Inteligente</span>
+              <span className="block mt-1 text-white drop-shadow-[0_2px_20px_rgba(255,255,255,0.4)] font-extrabold">Tecnologia Inteligente</span>
             </h1>
             
             <p className="text-xl text-white/90 leading-relaxed max-w-xl">
